@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BTV Landelijk — Verslag Landelijk Overleg (2 december 2026)</title>
+  <style>
+    :root {
+      --bg-page: #f4f7fb;
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --navy: #0f2c59;
+      --navy-light: #1e427d;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --alert-bg: #fff8eb;
+      --alert-border: #d97706;
+      --alert-text: #78350f;
+      --success: #15803d;
+      --success-bg: #f0fdf4;
+      --radius: 12px;
+      --shadow: 0 4px 20px rgba(15, 44, 89, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, #0f2c59 0%, #1a4382 100%);
+      color: #ffffff;
+      padding: 2.75rem 1.5rem 3.25rem;
+      border-bottom: 4px solid #3b82f6;
+    }
+
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .badge-date {
+      background: #ffffff;
+      color: var(--navy);
+      border-color: #ffffff;
+    }
+
+    .hero h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-subtitle {
+      margin: 0;
+      color: #dbeafe;
+      font-size: 1.05rem;
+      max-width: 68ch;
+    }
+
+    /* Quick nav */
+    .quick-nav {
+      max-width: 920px;
+      margin: -1.4rem auto 1.75rem;
+      padding: 0 1.5rem;
+    }
+
+    .quick-nav-inner {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 0.75rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .quick-nav-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-right: 0.5rem;
+    }
+
+    .nav-pill {
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--navy);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      transition: all 0.15s ease;
+    }
+
+    .nav-pill:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .nav-pill-important {
+      background: var(--alert-bg);
+      border-color: #fcd34d;
+      color: #92400e;
+      font-weight: 600;
+    }
+
+    /* Main layout */
+    .container {
+      max-width: 920px;
+      margin: 0 auto 4rem;
+      padding: 0 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.75rem 2rem;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .card h2 {
+      margin: 0 0 1rem;
+      font-size: 1.35rem;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .card p {
+      margin: 0 0 0.9rem;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .overview-card {
+      border-left: 5px solid var(--accent);
+      background: linear-gradient(to right, #f8fbff, #ffffff 35%);
+    }
+
+    /* List styling */
+    .styled-list {
+      margin: 0.5rem 0 0;
+      padding-left: 1.25rem;
+    }
+
+    .styled-list li {
+      margin-bottom: 0.5rem;
+    }
+
+    .styled-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Important callout card */
+    .important-card {
+      border: 1px solid #f59e0b;
+      border-left: 6px solid var(--alert-border);
+      background: #ffffff;
+    }
+
+    .important-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .important-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: var(--alert-bg);
+      color: #9a3412;
+      border: 1px solid #fdba74;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+    }
+
+    .important-lead {
+      background: var(--alert-bg);
+      border-radius: 8px;
+      padding: 0.9rem 1.1rem;
+      color: var(--alert-text);
+      font-weight: 600;
+      margin-bottom: 1.1rem;
+    }
+
+    .mail-quote {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-left: 4px solid #94a3b8;
+      border-radius: 8px;
+      padding: 1.25rem 1.4rem;
+      color: #334155;
+      font-size: 0.96rem;
+    }
+
+    .mail-quote-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    /* Interactive idea form */
+    .idea-box {
+      margin-top: 1.25rem;
+      background: var(--bg-subtle);
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 1.4rem;
+    }
+
+    .idea-box-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .idea-box-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .field-group label {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    input[type="text"],
+    select,
+    textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 0.65rem 0.85rem;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    input[type="text"]:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+
+    textarea {
+      min-height: 210px;
+      resize: vertical;
+      line-height: 1.6;
+    }
+
+    ::placeholder {
+      color: #94a3b8;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.6rem 1.05rem;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-light);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-accent:hover {
+      background: #1d4ed8;
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--navy);
+      border-color: #cbd5e1;
+    }
+
+    .btn-outline:hover {
+      background: #f1f5f9;
+      border-color: #94a3b8;
+    }
+
+    .btn-subtle {
+      background: #e2e8f0;
+      color: #334155;
+      font-size: 0.82rem;
+      padding: 0.4rem 0.75rem;
+    }
+
+    .btn-subtle:hover {
+      background: #cbd5e1;
+    }
+
+    .status-msg {
+      margin-top: 0.85rem;
+      padding: 0.65rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      display: none;
+    }
+
+    .status-msg.visible {
+      display: block;
+    }
+
+    .status-success {
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1px solid #bbf7d0;
+    }
+
+    .status-info {
+      background: var(--accent-soft);
+      color: var(--navy);
+      border: 1px solid #bfdbfe;
+    }
+
+    /* AI collaboration box */
+    .ai-box {
+      margin-top: 1.5rem;
+      background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 1.35rem 1.5rem;
+    }
+
+    .ai-box h3 {
+      margin: 0 0 0.6rem;
+      font-size: 1.1rem;
+      color: var(--navy);
+    }
+
+    .mail-link {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(37, 99, 235, 0.35);
+    }
+
+    .mail-link:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    /* Shared ideas list (Firebase) */
+    .shared-ideas-wrapper {
+      margin-top: 1.25rem;
+      display: none;
+    }
+
+    .shared-ideas-wrapper.visible {
+      display: block;
+    }
+
+    .shared-idea-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+      margin-top: 0.65rem;
+    }
+
+    .shared-idea-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+      font-weight: 600;
+    }
+
+    .shared-idea-body {
+      white-space: pre-wrap;
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding: 1rem 1.5rem 2.5rem;
+    }
+
+    @media (max-width: 640px) {
+      .card {
+        padding: 1.35rem 1.2rem;
+      }
+      .idea-box {
+        padding: 1.1rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .quick-nav,
+      .toolbar,
+      .btn-subtle {
+        display: none !important;
+      }
+      .card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="badge-row">
+        <span class="badge">BTV Landelijk</span>
+        <span class="badge badge-date">2 december 2026</span>
+      </div>
+      <h1>Landelijk overleg BTV</h1>
+      <p class="hero-subtitle">
+        Verslag van de belangrijkste onderwerpen, afspraken en lesideeën uit het landelijk overleg.
+      </p>
+    </div>
+  </header>
+
+  <nav class="quick-nav" aria-label="Snel naar onderdeel">
+    <div class="quick-nav-inner">
+      <span class="quick-nav-label">Snel naar:</span>
+      <a class="nav-pill" href="#overzicht">Overzicht</a>
+      <a class="nav-pill" href="#terugblik">Landelijke dag</a>
+      <a class="nav-pill" href="#taalperfect">Taalperfect</a>
+      <a class="nav-pill" href="#lesideeen-uitwisselen">Lesideeën &amp; Teams</a>
+      <a class="nav-pill" href="#beroepsproducten">It’s Learning</a>
+      <a class="nav-pill nav-pill-important" href="#anonimiseren">Anonimiseren (Belangrijk)</a>
+      <a class="nav-pill" href="#idee-delen">Jouw idee delen</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- OVERZICHT -->
+    <section id="overzicht" class="card overview-card">
+      <div class="section-kicker">Overzicht</div>
+      <h2>Waarom dit verslag belangrijk is</h2>
+      <p>
+        In dit verslag vind je de belangrijkste punten die in het landelijk overleg BTV aan bod zijn gekomen.
+        Neem er kennis van, sommige punten zijn best belangrijk en hebben invloed op jouw lesgeven.
+      </p>
+    </section>
+
+    <!-- PUNT 1 -->
+    <section id="terugblik" class="card">
+      <div class="section-kicker">Punten • 1</div>
+      <h2>Terugblik landelijke dag</h2>
+      <p>Collega’s vonden het fijn om even bij te kletsen en contact te maken.</p>
+      <p>
+        Het was goed om concreet bezig te zijn met de opvolger van Taalperfect en het bij elkaar
+        ‘in de keuken kijken’. Over beide punten straks meer.
+      </p>
+    </section>
+
+    <!-- PUNT 2 -->
+    <section id="taalperfect" class="card">
+      <div class="section-kicker">Punten • 2</div>
+      <h2>Taalperfectperikelen</h2>
+      <p>
+        De collega’s van de landelijke BTV-werkgroep zetten naar aanleiding van de opgehaalde informatie
+        verdere stappen om te komen tot de keuze voor de opvolger van Taalperfect. In de volgende nieuwsbrief
+        meer over deze stappen.
+      </p>
+    </section>
+
+    <!-- PUNT 3 -->
+    <section id="lesideeen-uitwisselen" class="card">
+      <div class="section-kicker">Punten • 3</div>
+      <h2>Lesideeën uitwisselen</h2>
+      <p>Er zijn mooie lesideeën uitgewisseld tijdens onze landelijke bijeenkomst. Dit idee bijvoorbeeld:</p>
+      <ul class="styled-list">
+        <li>
+          Maak gebruik van de ideeën die al uitgewerkt zijn! De ideeën vind je in de <strong>Teams van BTV-landelijk</strong>.
+        </li>
+        <li>In deze Teams worden de lesideeën geordend en overzichtelijk weggezet.</li>
+        <li>
+          De lesideeën worden opgenomen per onderdeel van het curriculum in de handleiding BTV-docent.
+        </li>
+      </ul>
+    </section>
+
+    <!-- PUNT 4 -->
+    <section id="beroepsproducten" class="card">
+      <div class="section-kicker">Punten • 4</div>
+      <h2>Voorbeelden beroepsproducten op It’s Learning</h2>
+      <p>
+        Houd er rekening mee dat sommige voorbeelden van beroepsproducten in It’s Learning horen bij opdrachten.
+        Er kunnen dus opzettelijk fouten in het voorbeeld zijn opgenomen om studenten aan het denken te zetten.
+      </p>
+      <p>Een goed voorbeeld van een <strong>PV Bevindingen</strong> volgt nog.</p>
+    </section>
+
+    <!-- PUNT 5: BELANGRIJK -->
+    <section id="anonimiseren" class="card important-card">
+      <div class="section-kicker">Punten • 5</div>
+      <div class="important-header">
+        <h2 style="margin: 0;">Anonimiseren van teksten</h2>
+        <span class="important-tag">Belangrijk voor jouw BTV-praktijk</span>
+      </div>
+
+      <div class="important-lead">
+        In het overleg is besproken en besloten dat studenten vanaf Q4 hun teksten geanonimiseerd moeten opsturen.
+      </div>
+
+      <p>Deze mail is daarvoor de onderbouwing:</p>
+
+      <blockquote class="mail-quote">
+        <span class="mail-quote-label">Onderbouwing per e-mail</span>
+        <p>
+          Regelmatig komen we als PA in aanraking met datalekken en problemen rondom anonimiseren of delen
+          van schriftelijke stukken zoals feedbackformulieren of documenten ten behoeve van portfolio’s.
+        </p>
+        <p>
+          Mede naar aanleiding van een recent datalek is de discussie rondom anonimisering opgevlamd en
+          ter ore gekomen van de sectorleiding BPO.
+        </p>
+        <p>
+          Uit een grove inventarisatie die Sanne en ik deze week hebben gemaakt gaat het in potentie om een
+          zeer groot aantal documenten die onjuist geanonimiseerd (kunnen) zijn. In navolging hiervan wordt er
+          door de PA een melding gemaakt van een datalek bij de autoriteit persoonsgegevens. Daarbij wordt er
+          gevraagd wat de PA als (korte termijn) oplossing aan dit datalek gaat doen. Een van de punten die
+          hierin wordt gemotiveerd is dat de handleiding anonimisering expliciet onder de aandacht wordt gebracht
+          bij onze docenten en studenten.
+        </p>
+        <p>
+          In opdracht van Nicolien laat ik daarom het verzoek uitgaan om binnen de sectie BTV aandacht te vragen
+          voor anonimisering en de wijze waarop dat gebeurt. Ondanks dat er gewerkt wordt aan een update voor
+          de huidige handleiding is het voor de korte termijn zeer wenselijk om de bestaande handleiding
+          uitdrukkelijk onder de aandacht te brengen van docenten, waarvan de BTV-docenten specifiek.
+          <em>(De bij mij laatst bekende versie van de handleiding heb ik in de bijlage toegevoegd).</em>
+        </p>
+      </blockquote>
+    </section>
+
+    <!-- SPECIFICATIES & INTERACTIEF DEEL -->
+    <section id="idee-delen" class="card">
+      <div class="section-kicker">Specificaties</div>
+      <h2>Lesideeën</h2>
+      <p>
+        Heb je een goed idee, maar nog niet gedeeld? Schroom niet, deel jouw idee.<br />
+        Heb je een goed idee van een collega uitgeprobeerd? Ben je daar enthousiast over? Deel jouw ervaring.
+        Stuur jouw tekst op naar
+        <a class="mail-link" href="mailto:dirkjaap.de.bie@politieacademie.nl">dirkjaap.de.bie@politieacademie.nl</a>
+        dan verdeel ik jouw enthousiasme over de anderen!
+      </p>
+
+      <!-- Interactief invoerveld -->
+      <div class="idea-box">
+        <div class="idea-box-header">
+          <h3 class="idea-box-title">Heb je ideeën of een ervaring om te delen?</h3>
+          <button type="button" id="btnTemplate" class="btn btn-subtle" title="Zet een invulsjabloon in het tekstveld">
+            Vul voorbeeldstructuur in
+          </button>
+        </div>
+
+        <div class="form-grid">
+          <div class="field-group">
+            <label for="docentNaam">Jouw naam (en eventueel locatie/team)</label>
+            <input
+              type="text"
+              id="docentNaam"
+              placeholder="Bijv. Jan Jansen – Politieacademie Apeldoorn"
+            />
+          </div>
+          <div class="field-group">
+            <label for="bijdrageType">Soort bijdrage</label>
+            <select id="bijdrageType">
+              <option value="Eigen lesidee">Eigen lesidee</option>
+              <option value="Ervaring met lesidee van een collega">Ervaring met lesidee van een collega</option>
+              <option value="Vraag / interesse in AI-lessen">Vraag / interesse in AI-lessen</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group" style="margin-bottom: 0.9rem;">
+          <label for="onderwerpTitel">Onderwerp / onderdeel van het BTV-curriculum</label>
+          <input
+            type="text"
+            id="onderwerpTitel"
+            placeholder="Bijv. PV Bevindingen, anonimiseren, feedback geven, Taalverzorging..."
+          />
+        </div>
+
+        <div class="field-group">
+          <label for="ideeTekst">Jouw tekst (bewerkbaar)</label>
+          <textarea
+            id="ideeTekst"
+            placeholder="Typ of plak hier jouw lesidee of ervaring...
+
+Suggesties om op te nemen:
+• Wat is het doel van de lesactiviteit?
+• Hoe pak je het aan met de studenten?
+• Heb je een idee van een collega uitgeprobeerd? Wat viel op of werkte goed?
+• Eventuele tips of aandachtspunten voor collega's."
+          ></textarea>
+        </div>
+
+        <div class="toolbar">
+          <button type="button" id="btnDownloadDoc" class="btn btn-primary">
+            Download als Word (.doc)
+          </button>
+          <button type="button" id="btnDownloadTxt" class="btn btn-outline">
+            Download als tekst (.txt)
+          </button>
+          <button type="button" id="btnCopy" class="btn btn-outline">
+            Kopieer tekst
+          </button>
+          <button type="button" id="btnEmail" class="btn btn-accent">
+            Open in e-mail naar Dirk-Jaap
+          </button>
+          <button type="button" id="btnSaveFirebase" class="btn btn-outline" style="display: none;">
+            Opslaan in gedeelde omgeving
+          </button>
+        </div>
+
+        <div id="statusMsg" class="status-msg" role="status" aria-live="polite"></div>
+
+        <div id="sharedIdeasWrapper" class="shared-ideas-wrapper">
+          <h4 style="margin: 1rem 0 0.25rem; color: var(--navy);">Recent gedeelde bijdragen</h4>
+          <div id="sharedIdeasList"></div>
+        </div>
+      </div>
+
+      <!-- AI-lessen toelichting -->
+      <div class="ai-box">
+        <h3>Samen lessen ontwikkelen met AI</h3>
+        <p>
+          In de lesideeën heb ik wat lessen opgenomen die ik met AI in elkaar heb gedraaid. Het betreft eigen
+          lessen die zeker géén e-learnings zijn maar lessen die zijn gepersonaliseerd naar de leerbehoefte van
+          mijn studenten. Ik laat AI de leeractiviteiten die ik bedenk, omzetten in een html-code. Dit is een
+          website. Deze website deel ik met studenten. Ik laat AI voor mij werken.
+        </p>
+        <p>
+          Zijn collega’s die dit interessant vinden en ook een en ander willen uitproberen wat AI zou kunnen
+          betekenen, kom bij mij op de lijn,
+          <a class="mail-link" href="mailto:dirkjaap.de.bie@politieacademie.nl">dirkjaap.de.bie@politieacademie.nl</a>.
+          We zouden gezamenlijk mooie lessen kunnen ontwikkelen voor onze studenten.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    BTV Landelijk • Verslag Landelijk overleg BTV • 2 december 2026
+  </footer>
+
+  <!-- Kernfunctionaliteit: altijd beschikbaar (ook lokaal / offline) -->
+  <script>
+    (function () {
+      const naamEl = document.getElementById("docentNaam");
+      const typeEl = document.getElementById("bijdrageType");
+      const titelEl = document.getElementById("onderwerpTitel");
+      const tekstEl = document.getElementById("ideeTekst");
+      const statusEl = document.getElementById("statusMsg");
+
+      const STORAGE_KEY = "btv_landelijk_idee_concept_20261202";
+
+      function showStatus(message, type) {
+        statusEl.textContent = message;
+        statusEl.className = "status-msg visible " + (type === "success" ? "status-success" : "status-info");
+      }
+
+      // Herstel eventueel concept uit localStorage zodat werk niet verloren gaat
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+        if (saved) {
+          if (saved.naam) naamEl.value = saved.naam;
+          if (saved.type) typeEl.value = saved.type;
+          if (saved.titel) titelEl.value = saved.titel;
+          if (saved.tekst) tekstEl.value = saved.tekst;
+        }
+      } catch (e) {}
+
+      function saveDraftLocally() {
+        try {
+          localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify({
+              naam: naamEl.value,
+              type: typeEl.value,
+              titel: titelEl.value,
+              tekst: tekstEl.value
+            })
+          );
+        } catch (e) {}
+      }
+
+      [naamEl, typeEl, titelEl, tekstEl].forEach((el) => {
+        el.addEventListener("input", saveDraftLocally);
+        el.addEventListener("change", saveDraftLocally);
+      });
+
+      // Sjabloonknop
+      document.getElementById("btnTemplate").addEventListener("click", function () {
+        if (tekstEl.value.trim().length > 0) {
+          const ok = confirm("Het tekstveld bevat al tekst. Wil je de voorbeeldstructuur onderaan toevoegen?");
+          if (!ok) return;
+          tekstEl.value += "\n\n";
+        }
+        tekstEl.value +=
+          "1. Doel van de lesactiviteit:\n[Beschrijf kort wat studenten leren of oefenen]\n\n" +
+          "2. Aanpak in de les:\n[Beschrijf hoe je de activiteit uitvoert en hoe lang het duurt]\n\n" +
+          "3. Ervaring / reactie van studenten:\n[Wat werkte goed? Wat zou je een collega aanraden?]\n\n" +
+          "4. Benodigdheden / tips:\n[Eventuele materialen, linkjes of aandachtspunten]";
+        tekstEl.focus();
+        saveDraftLocally();
+        showStatus("Voorbeeldstructuur toegevoegd. Je kunt de tekst nu direct bewerken.", "info");
+      });
+
+      function buildPlainText() {
+        const naam = naamEl.value.trim() || "(Niet ingevuld)";
+        const type = typeEl.value;
+        const titel = titelEl.value.trim() || "(Geen onderwerp ingevuld)";
+        const tekst = tekstEl.value.trim();
+        const datum = new Date().toLocaleDateString("nl-NL");
+
+        return [
+          "BTV LANDELIJK — INGEZONDEN LESIDEE / ERVARING",
+          "==============================================",
+          "Datum: " + datum,
+          "Naam: " + naam,
+          "Soort bijdrage: " + type,
+          "Onderwerp / curriculumonderdeel: " + titel,
+          "",
+          "TEKST:",
+          "----------------------------------------------",
+          tekst || "(Geen tekst ingevuld)",
+          "",
+          "----------------------------------------------",
+          "Versturen aan: dirkjaap.de.bie@politieacademie.nl"
+        ].join("\n");
+      }
+
+      function safeFilename(ext) {
+        const base = (titelEl.value.trim() || "BTV-lesidee")
+          .toLowerCase()
+          .replace(/[^a-z0-9-_]+/gi, "-")
+          .replace(/^-+|-+$/g, "");
+        return (base || "BTV-lesidee") + "." + ext;
+      }
+
+      function triggerDownload(blob, filename) {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+
+      function escapeHtml(str) {
+        return str
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      // Download .txt
+      document.getElementById("btnDownloadTxt").addEventListener("click", function () {
+        if (!tekstEl.value.trim()) {
+          showStatus("Vul eerst een tekst in bij 'Jouw tekst' voordat je downloadt.", "info");
+          tekstEl.focus();
+          return;
+        }
+        const blob = new Blob(["\ufeff" + buildPlainText()], { type: "text/plain;charset=utf-8" });
+        const filename = safeFilename("txt");
+        triggerDownload(blob, filename);
+        showStatus("Tekstbestand (" + filename + ") gedownload.", "success");
+      });
+
+      // Download .doc (Word-compatibel)
+      document.getElementById("btnDownloadDoc").addEventListener("click", function () {
+        if (!tekstEl.value.trim()) {
+          showStatus("Vul eerst een tekst in bij 'Jouw tekst' voordat je downloadt.", "info");
+          tekstEl.focus();
+          return;
+        }
+        const naam = escapeHtml(naamEl.value.trim() || "Niet ingevuld");
+        const type = escapeHtml(typeEl.value);
+        const titel = escapeHtml(titelEl.value.trim() || "Lesidee BTV");
+        const tekst = escapeHtml(tekstEl.value.trim()).replace(/\n/g, "<br>");
+        const datum = escapeHtml(new Date().toLocaleDateString("nl-NL"));
+
+        const wordHtml =
+          '<html xmlns:o="urn:schemas-microsoft-com:office:office" ' +
+          'xmlns:w="urn:schemas-microsoft-com:office:word" ' +
+          'xmlns="http://www.w3.org/TR/REC-html40">' +
+          '<head><meta charset="utf-8"><title>' + titel + "</title>" +
+          "<style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt;color:#1e293b;line-height:1.5;}" +
+          "h1{color:#0f2c59;font-size:16pt;margin-bottom:6pt;}" +
+          ".meta{background:#f8fafc;border:1px solid #cbd5e1;padding:10pt;margin-bottom:14pt;}" +
+          "</style></head><body>" +
+          "<h1>BTV Landelijk — " + titel + "</h1>" +
+          '<div class="meta">' +
+          "<strong>Datum:</strong> " + datum + "<br>" +
+          "<strong>Naam:</strong> " + naam + "<br>" +
+          "<strong>Soort bijdrage:</strong> " + type +
+          "</div>" +
+          "<p>" + tekst + "</p>" +
+          '<p style="color:#64748b;font-size:9.5pt;margin-top:20pt;">Bestemd voor: dirkjaap.de.bie@politieacademie.nl</p>' +
+          "</body></html>";
+
+        const blob = new Blob(["\ufeff" + wordHtml], { type: "application/msword;charset=utf-8" });
+        const filename = safeFilename("doc");
+        triggerDownload(blob, filename);
+        showStatus("Word-document (" + filename + ") gedownload.", "success");
+      });
+
+      // Kopieer naar klembord
+      document.getElementById("btnCopy").addEventListener("click", async function () {
+        if (!tekstEl.value.trim()) {
+          showStatus("Vul eerst een tekst in om te kopiëren.", "info");
+          tekstEl.focus();
+          return;
+        }
+        const content = buildPlainText();
+        try {
+          await navigator.clipboard.writeText(content);
+          showStatus("Tekst gekopieerd naar het klembord.", "success");
+        } catch (err) {
+          tekstEl.select();
+          document.execCommand("copy");
+          showStatus("Tekst uit het tekstveld geselecteerd en gekopieerd.", "success");
+        }
+      });
+
+      // Open in e-mail
+      document.getElementById("btnEmail").addEventListener("click", function () {
+        const subject = "BTV Landelijk - " + (titelEl.value.trim() || typeEl.value);
+        const body = buildPlainText();
+        window.location.href =
+          "mailto:dirkjaap.de.bie@politieacademie.nl?subject=" +
+          encodeURIComponent(subject) +
+          "&body=" +
+          encodeURIComponent(body);
+      });
+    })();
+  </script>
+
+  <!-- Firebase-koppeling met de opgegeven configuratie -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
+    import { getDatabase, ref, push, onValue, query, limitToLast } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-database.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyB12mTMBnuxdC4W4htyFO_C7Dnh3maVKew",
+      authDomain: "decoroefening.firebaseapp.com",
+      databaseURL: "https://decoroefening-default-rtdb.europe-west1.firebasedatabase.app",
+      projectId: "decoroefening",
+      storageBucket: "decoroefening.firebasestorage.app",
+      messagingSenderId: "945998495824",
+      appId: "1:945998495824:web:a76dc7519b3b262a021155"
+    };
+
+    try {
+      const app = initializeApp(firebaseConfig);
+      const db = getDatabase(app);
+      const ideasRef = ref(db, "btv_landelijk_ideeen");
+
+      const btnSave = document.getElementById("btnSaveFirebase");
+      const statusEl = document.getElementById("statusMsg");
+      const sharedWrapper = document.getElementById("sharedIdeasWrapper");
+      const sharedList = document.getElementById("sharedIdeasList");
+
+      btnSave.style.display = "inline-flex";
+
+      btnSave.addEventListener("click", async () => {
+        const tekst = document.getElementById("ideeTekst").value.trim();
+        if (!tekst) {
+          statusEl.textContent = "Vul eerst een tekst in voordat je opslaat.";
+          statusEl.className = "status-msg visible status-info";
+          return;
+        }
+        try {
+          await push(ideasRef, {
+            naam: document.getElementById("docentNaam").value.trim() || "Anonieme collega",
+            type: document.getElementById("bijdrageType").value,
+            onderwerp: document.getElementById("onderwerpTitel").value.trim() || "Algemeen",
+            tekst: tekst,
+            datum: new Date().toLocaleDateString("nl-NL"),
+            createdAt: Date.now()
+          });
+          statusEl.textContent = "Jouw bijdrage is opgeslagen in de gedeelde database.";
+          statusEl.className = "status-msg visible status-success";
+        } catch (err) {
+          statusEl.textContent = "Opslaan in Firebase is geblokkeerd door databaserechten. Gebruik gerust de download- of e-mailknop.";
+          statusEl.className = "status-msg visible status-info";
+        }
+      });
+
+      const recentQuery = query(ideasRef, limitToLast(10));
+      onValue(
+        recentQuery,
+        (snapshot) => {
+          const val = snapshot.val();
+          if (!val) return;
+          const items = Object.values(val).reverse();
+          sharedList.innerHTML = "";
+          items.forEach((item) => {
+            const box = document.createElement("div");
+            box.className = "shared-idea-item";
+
+            const meta = document.createElement("div");
+            meta.className = "shared-idea-meta";
+            meta.textContent = `${item.onderwerp || "Lesidee"} • ${item.type || ""} • ${item.naam || "Collega"} (${item.datum || ""})`;
+
+            const body = document.createElement("p");
+            body.className = "shared-idea-body";
+            body.textContent = item.tekst || "";
+
+            box.appendChild(meta);
+            box.appendChild(body);
+            sharedList.appendChild(box);
+          });
+          sharedWrapper.classList.add("visible");
+        },
+        () => {
+          // Geen leesrechten: gedeelde lijst blijft verborgen zonder foutmelding
+        }
+      );
+    } catch (e) {
+      // Negeer stil als de pagina offline of zonder module-ondersteuning wordt geopend
+    }
+  </script>
+</body>
+</html>
